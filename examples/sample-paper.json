@@ -1,0 +1,53 @@
+{
+  "paper_title": "示例试卷：数学与物理基础",
+  "questions": [
+    {
+      "serial_number": 1,
+      "type": "single_choice",
+      "category_name": "集合",
+      "content": "已知集合 $A = \\{1, 2, 3\\}$，$B = \\{2, 3, 4\\}$，则 $A \\cap B$ 等于（ ）",
+      "options": [
+        { "key": "A", "text": "$\\{1\\}$" },
+        { "key": "B", "text": "$\\{2, 3\\}$" },
+        { "key": "C", "text": "$\\{4\\}$" },
+        { "key": "D", "text": "$\\{1, 4\\}$" }
+      ]
+    },
+    {
+      "serial_number": 2,
+      "type": "single_choice",
+      "category_name": "函数",
+      "content": "下列函数中，在区间 $(0, +\\infty)$ 上单调递增的是（ ）",
+      "options": [
+        { "key": "A", "text": "$y = -x + 1$" },
+        { "key": "B", "text": "$y = x^2$" },
+        { "key": "C", "text": "$y = \\frac{1}{x}$" },
+        { "key": "D", "text": "$y = -x^2$" }
+      ]
+    },
+    {
+      "serial_number": 3,
+      "type": "fill_in_the_blank",
+      "category_name": "导数",
+      "content": "函数 $f(x) = x^2$ 在 $x = 1$ 处的导数值为 ______。"
+    },
+    {
+      "serial_number": 4,
+      "type": "calculation",
+      "category_name": "积分",
+      "content": "计算定积分：\n\n$$\\int_0^1 x^2 \\, dx$$"
+    },
+    {
+      "serial_number": 5,
+      "type": "calculation",
+      "category_name": "矩阵",
+      "content": "计算矩阵乘法：\n\n$$\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix} \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$$"
+    },
+    {
+      "serial_number": 6,
+      "type": "calculation",
+      "category_name": "多行公式",
+      "content": "求解方程：\n\n$$\\begin{aligned} x + y &= 3 \\\\ 2x - y &= 0 \\end{aligned}$$"
+    }
+  ]
+}
